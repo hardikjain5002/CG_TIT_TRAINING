@@ -3,7 +3,7 @@ package CG_TIT_TRAINING;
 import java.util.*;
 
 public class TERRIF {
-    public static void main(String[] args) {
+    static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
@@ -33,13 +33,13 @@ public class TERRIF {
         }
 
         double hazardFee = 0;
-        if (hazardous.equalsIgnoreCase("Yes")) {
+        if (hazardous.equals("Yes")) {
             hazardFee = 500;
         }
 
         double total = base + heavy + hazardFee;
 
-        if (priority.equalsIgnoreCase("Yes")) {
+        if (priority.equals("Yes")) {
             total = total * 1.25;
         }
 
